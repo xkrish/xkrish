@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders profile audit header', () => {
+test('renders viral script generator header', () => {
   render(<App />);
-  const headerElement = screen.getByText(/Profile Audit/i);
+  const headerElement = screen.getByText(/Viral Script Generator/i);
   expect(headerElement).toBeInTheDocument();
 });
